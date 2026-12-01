@@ -37,39 +37,4 @@ dialog#lightbox::backdrop {
   background-color: rgba(168, 107, 107, 0.8);
 }
 
-.accordeon {
-  position: absolute;
-  inset: 0;
-  perspective: 1500px;
-  pointer-events: none;
-}
 
-.panneau {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: var(--w);
-  height: var(--h);
-  transform-style: preserve-3d;
-  transform-origin: left center;
-  animation: deplier 900ms ease-in-out both;
-}
-
-.panneau .panneau {
-  left: 100%;
-}
-
-@keyframes deplier {
-  from {
-    transform: rotateY(calc(var(--sens) * 90deg));
-  }
-  to {
-    transform: rotateY(0);
-  }
-}
-
-@keyframes fondu {
-  from {
-    opacity: 0;
-  }
-}
