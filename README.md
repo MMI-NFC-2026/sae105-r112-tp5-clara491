@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Laprade
+- prénom : Clara
+- URL Netlify : 
 
 # Travail
 

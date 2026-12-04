@@ -1,3 +1,40 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+
+
+}
+#lightbox[open] {
+  animation: width 600ms;
+}
+@keyframes transform {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+
+@keyframes opacity {
+  from {
+    opacity: 0;
+  }
+}
+
+dialog#lightbox::backdrop {
+  animation: width 3s;
+}
+
+#lightbox img {
+}
+
+::backdrop {
+  background-color: rgba(168, 107, 107, 0.8);
+}
+
+
